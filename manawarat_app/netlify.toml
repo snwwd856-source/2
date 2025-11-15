@@ -4,13 +4,13 @@
   functions = "dist/netlify/functions"
 
 [[redirects]]
-  from = "/api/*"
-  to = "/.netlify/functions/server"
+  from = "/api/trpc/*"
+  to = "/.netlify/functions/trpc"
   status = 200
 
 [[redirects]]
-  from = "/trpc/*"
-  to = "/.netlify/functions/server"
+  from = "/api/*"
+  to = "/.netlify/functions/trpc"
   status = 200
 
 [[redirects]]
